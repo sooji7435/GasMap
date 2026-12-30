@@ -116,7 +116,7 @@ struct BottomSheetView: View {
     
     // MARK: - Station List
     private var stationListView: some View {
-        VStack(spacing: 0) {
+        VStack() {
             // 정렬 토글
             HStack {
                 Spacer()
