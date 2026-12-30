@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="GasMap/Assets.xcassets/AppIcon.appiconset/512.png" width="160" alt="싸유 앱 아이콘">
+  <img src="docs/icon.png" width="160" alt="싸유 앱 아이콘">
 </p>
 
 <h1 align="center">싸유</h1>
