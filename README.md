@@ -19,10 +19,9 @@
 ### 주유소 찾기
 
 <p>
-  <img src="docs/map.png" width="23%" alt="가격이 색으로 구분된 지도">
-  <img src="docs/list.png" width="23%" alt="가격순 주유소 목록">
-  <img src="docs/filter.png" width="23%" alt="가격 기준과 브랜드 필터">
-  <img src="docs/detail.png" width="23%" alt="주유소 상세 화면">
+  <img src="docs/map.png" width="31%" alt="가격이 색으로 구분된 지도">
+  <img src="docs/list.png" width="31%" alt="가격순 주유소 목록">
+  <img src="docs/filter.png" width="31%" alt="가격 기준과 브랜드 필터">
 </p>
 
 - 주변 평균보다 싸면 초록색, 비슷하면 주황색, 비싸면 빨간색으로 보여줍니다.
@@ -35,11 +34,12 @@
 ### 주유 기록
 
 <p>
-  <img src="docs/log-input.png" width="23%" alt="주유량을 입력하는 화면">
-  <img src="docs/log.png" width="23%" alt="월별 주유 기록">
+  <img src="docs/detail.png" width="31%" alt="주유소 상세 화면">
+  <img src="docs/log-input.png" width="31%" alt="주유량을 입력하는 화면">
+  <img src="docs/log.png" width="31%" alt="월별 주유 기록">
 </p>
 
-- 주유량을 입력하면 금액을 계산해 기록합니다.
+- 주유소 상세 화면에서 주유량을 입력하면 금액을 계산해 기록합니다.
 - 주유 횟수, 주유량, 지출, 평균 단가를 월별로 봅니다.
 
 ### 즐겨찾기와 위젯
