@@ -7,7 +7,7 @@
 <p align="center"><b>내 주변 주유소 가격을 지도 한 화면에서 비교하는 iOS 앱</b></p>
 
 <p align="center">
-  <a href="https://apps.apple.com/kr/app/id6762500160"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/ko-kr?size=250x83" height="48" alt="App Store에서 다운로드"></a>
+  <a href="https://apps.apple.com/kr/app/id6762500160"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/ko-kr?size=250x83" height="60" alt="App Store에서 다운로드"></a>
 </p>
 
 ## 소개
