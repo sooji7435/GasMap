@@ -6,7 +6,7 @@
 //
 
 import XCTest
-@testable import OilMap
+@testable import GasMap
 
 final class OilMapTests: XCTestCase {
 
